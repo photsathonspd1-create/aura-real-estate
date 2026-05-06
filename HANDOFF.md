@@ -1,5 +1,21 @@
 # HANDOFF.md — AURA Development Real Estate Portfolio
 
+> **GitHub:** https://github.com/photsathonspd1-create/aura-real-estate
+> **Branch:** `aura-real-estate`
+> **Last Updated:** 2026-05-07
+
+---
+
+## 🔄 Agent Flow — อ่านก่อนเริ่มทำงาน
+
+```
+1. Clone repo → git clone https://github.com/photsathonspd1-create/aura-real-estate.git
+2. อ่าน HANDOFF.md (ไฟล์นี้) เพื่อเข้าใจสถานะปัจจุบัน
+3. ดู "สิ่งที่ต้องทำต่อ" ด้านล่าง
+4. ทำงาน → commit → push ขึ้น branch เดิม
+5. อัพเดท HANDOFF.md ทุกครั้งหลังทำงานเสร็จ
+```
+
 ## สถานะปัจจุบัน (2026-05-07)
 
 ### ✅ สิ่งที่เสร็จแล้ว
