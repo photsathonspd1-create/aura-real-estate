@@ -1,0 +1,6 @@
+[
+  { "id": "condo", "name": "คอนโดมิเนียม", "subtitle": "ติดรถไฟฟ้า ใจกลางเมือง", "count": 420, "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80" },
+  { "id": "house", "name": "บ้านเดี่ยว", "subtitle": "พื้นที่กว้าง สำหรับครอบครัว", "count": 185, "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" },
+  { "id": "townhome", "name": "ทาวน์โฮม", "subtitle": "ดีไซน์ทันสมัย คุ้มค่า", "count": 95, "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" },
+  { "id": "villa", "name": "วิลล่า", "subtitle": "หรูหรา ส่วนตัว ริมทะเล", "count": 64, "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80" }
+]
